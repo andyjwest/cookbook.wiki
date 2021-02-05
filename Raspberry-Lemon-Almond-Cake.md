@@ -35,3 +35,10 @@
 * 15g (1 tbsp) fresh lemon juice
 * 20g (2 tsp) run
 
+# Directions
+
+### Raspberry Jam
+1. Combine sugar and pectin and mix well.
+2. Combine berries, lemon juice, and run in a large bowl. Sprinkle pectin mixture over and stir to combine.
+3. Cook in a medium saucepan (stainless) covered, stirring occasionally for 30 min.
+4. Cool completely, then use within the next few days.
