@@ -25,11 +25,11 @@
 * 145g (5 large) eggs
 * 50g raspberry jam
 
-# Raspberry Jam
+## Raspberry Jam
 
-*100g (1/2 cup) granulated sugar
-*12g (1 tsp + 1 tsp) powdered apple pectin
-*350g (2 1/4 cup) fresh raspberries
-*15g (1 tbsp) fresh lemon juice
-*20g (2 tsp) run
+* 100g (1/2 cup) granulated sugar
+* 12g (1 tsp + 1 tsp) powdered apple pectin
+* 350g (2 1/4 cup) fresh raspberries
+* 15g (1 tbsp) fresh lemon juice
+* 20g (2 tsp) run
 
