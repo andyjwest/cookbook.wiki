@@ -37,6 +37,13 @@
 
 # Directions
 
+## Lemon Curd
+1. Dissolve **3g gelatin** in **12g cold water** in a small bowl.
+2. Combine **3g lemon zest**, **95g lemon juice**, and **115g sugar** in a medium saucepan and simmer over **medium heat** until sugar is dissolved.
+3. Whisk the **160g eggs** in a large bowl. While whisking, pour 1/4 of the curd mixture into the bowl. Repeat. Pour the tempered eggs into the saucepan. and whisk to combine.
+4. Cook over **medium heat** stirring continuously until it bubbles, then whisk in the gelatin mixture. Let cool until just warm.
+5. Add the butter and whisk until silky smooth. Let cool completely.
+
 ### Raspberry Jam
 1. Combine sugar and pectin and mix well.
 2. Combine berries, lemon juice, and run in a large bowl. Sprinkle pectin mixture over and stir to combine.
