@@ -10,7 +10,7 @@
 
 ## For the grapefruit filling:
 * 100 ml grapefruit juice, freshly squeezed
-* 12g cornflour
+* 12g corn starch
 * 1 egg
 * 70g sugar
 * 50g unsalted butter
