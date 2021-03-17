@@ -1,4 +1,4 @@
-#Ingredience
+# Ingredience
 
 ## For the macaron paste:
 * 205g icing sugar
@@ -20,17 +20,6 @@
 
 ## For the finish:
 * 1 fresh grapefruit
-* 1 gold coloring spray
-
-## Utensils:
-* Kitchenaid K5 stand mixer
-* Stainless Steel Mesh Strainer
-* Rubber Spatula
-* Large Piping Bags
-* "Bakewell" paper
-* Excellence Saucepan
-* Matfer Professional Whisk
-* Stainless Steel Bain-Marie Pot
 
 # Directions
 ## Preheat the Oven to 165°C/330°F
@@ -56,5 +45,16 @@
 5. Bake at 165°C/330°F for 12 min.
 6. If the top comes away from the bottom, they need a minute more.
 
+## Make the Filling
+1. In a saucepan, crack the whole egg and add 70g sugar.
+2. Beat until combined.
+3. Add 12g corn starch and mix to combine.
+4. Add 100ml grapefruit juice.
+5. Cook over medium heat until creamy and thick. Remove from heat.
+6. Add 50g cubed unsalted butter and mixed to combine.
 
-
+## Assembly
+1. Once everything is cool, pipe filling between two macaron halves.
+2. Melt white chocolate in a bain-marie.
+3. Dip macarons halfway in white chocolate, then balance on their side to cool, allowing the white chocolate to pool to make a stand. 
+ 
