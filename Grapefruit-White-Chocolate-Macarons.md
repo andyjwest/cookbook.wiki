@@ -24,7 +24,7 @@
 # Directions
 ## Preheat the Oven to 165°C/330°F
 ## Make Almond Paste
-1. In a food processor, finely grind the almond powder and icing sugar.
+1. In a food processor, finely grind the 190g almond powder and 205g icing sugar.
 2. Pass the almond and icing sugar mix through a fine sieve, discarding any large pieces that don't make it through.
 3. Add 72g of egg whites and food coloring to the almond/sugar mix to a paste. Don't overwork the paste.
 4. Cover with plastic wrap.
