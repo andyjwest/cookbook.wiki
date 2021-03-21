@@ -42,7 +42,7 @@
 2. Pipe circles about an inch apart holding the bag vertically.
 3. Knock the bubbles out by banning the tray on the table.
 4. Let sit for 30-50 min so that they are dry to the touch.
-5. Bake at 165°C/330°F for 12 min.
+5. Bake at 165°C/330°F for 12 to 15 min.
 6. If the top comes away from the bottom, they need a minute more.
 
 ## Make the Filling
