@@ -33,4 +33,5 @@
 10. While the star is rising, preheat the oven to 400°F.
 11. Brush the star with a thin coat of the beaten egg. Bake it for 12 to 15 minutes, until it's nicely golden with dark brown cinnamon streaks; the center should register 200°F on a digital thermometer.
 12. Remove the loaf from the oven and allow it to cool for about 10 minutes before serving. Dust with confectioners' sugar and serve warm or at room temperature.
-13. Store any leftover bread, well wrapped in plastic, at room temperature for several days. Freeze for longer storage. To reheat bread for serving, place it on a baking sheet and tent it loosely with aluminum foil. Place in a preheated 350°F oven, and warm for about 15 minutes, or until it's as hot as you like.
+
+Store any leftover bread, well wrapped in plastic, at room temperature for several days. Freeze for longer storage. To reheat bread for serving, place it on a baking sheet and tent it loosely with aluminum foil. Place in a preheated 350°F oven, and warm for about 15 minutes, or until it's as hot as you like.
